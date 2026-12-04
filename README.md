@@ -421,3 +421,5 @@ O projeto possui uma documentação técnica complementar, que apresenta informa
 **Backend e banco de dados:** Supabase / PostgreSQL.
 
 **Hospedagem:** Vercel.
+
+**Drive-Evidencias-chatgpt:** [https://drive.google.com/drive/folders/1URwgisJouAsz5p9ZCR6M3ROsTSQrhytz?usp=sharing).
