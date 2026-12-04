@@ -8,6 +8,8 @@ O sistema reúne cadastros, gerenciamento de responsáveis, colaboradores, acomp
 
 **Repositório:** [https://github.com/icarofecaf/sistema-discipulados](https://github.com/icarofecaf/sistema-discipulados)
 
+**Drive-Evidencias-chatgpt:** [https://drive.google.com/drive/folders/1URwgisJouAsz5p9ZCR6M3ROsTSQrhytz?usp=sharing).
+
 ---
 
 ## Sobre o projeto
